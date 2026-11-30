@@ -1,9 +1,9 @@
 {
-  "id": "2026-11-next-feature",
-  "question": "What should we build next?",
+  "id": "2026-11-first-spell",
+  "question": "Which spell should come next?",
   "options": [
-    { "id": "tournament", "title": "Tournament mode", "text": "5 rounds in a row, upgrade your spells between rounds" },
-    { "id": "spells",     "title": "More spells",     "text": "Homing orb, boomerang, gravity well and more" },
-    { "id": "arenas",     "title": "New arenas",      "text": "New shapes, new obstacles, new ways to fall in" }
+    { "id": "homing_orb",   "title": "Homing orb",   "text": "Slow, but it follows its target" },
+    { "id": "boomerang",    "title": "Boomerang",    "text": "Flies out and hits again on the way back" },
+    { "id": "gravity_well", "title": "Gravity well", "text": "Pulls every mage nearby towards its centre" }
   ]
 }
